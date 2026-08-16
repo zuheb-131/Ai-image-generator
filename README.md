@@ -1,4 +1,4 @@
-# AI Image Generator (Puter.js)
+# AI Image Generator
 
 A lightweight web app to generate AI images using Puter.js in the browser.
 
