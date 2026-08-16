@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Image Studio</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://js.puter.com/v2/"></script>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>AI Image Studio</h1>
+      <p>Generate images instantly using Puter.js</p>
+    </header>
+
+    <section class="controls">
+      <div class="input-group">
+        <input type="text" id="prompt-input" placeholder="e.g., A cybernetic samurai in neon Tokyo..." required />
+      </div>
+
+      <div class="settings-group">
+        <label for="model-select">Choose AI Model:</label>
+        <select id="model-select">
+          <option value="x-ai/grok-imagine-image">xAI Grok Imagine</option>
+          <option value="openai/gpt-image-1-mini">OpenAI GPT Image 1 Mini</option>
+          <option value="google/imagen-4.0-fast">Google Imagen 4.0 Fast</option>
+          <option value="black-forest-labs/flux-schnell">FLUX.1 Schnell</option>
+        </select>
+      </div>
+
+      <button id="generate-btn" onclick="handleGenerate()">Generate Image</button>
+    </section>
+
+    <section class="output-area">
+      <div id="status-spinner" class="spinner hidden">
+        <div class="loader"></div>
+        <p>Generating your image, please wait...</p>
+      </div>
+      <div id="image-container"></div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
